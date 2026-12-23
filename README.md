@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey, I'm MeadowSnyder
 
-<!--
-**MeadowSnyder/MeadowSnyder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Probably reading docs. Frontend engineer.
 
-Here are some ideas to get you started:
+> Make it work, make it right, make it fast. | Security engineer • speaks Hebrew • tea & sci-fi novels
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+
+- 📚 Learning Java and Python
+- 📍 Around Houston, TX, USA
+- 🧪 Exploring databases
+
+### Daily drivers
+
+- TypeScript & React
+- Go & PostgreSQL
+- C#
+- Python, Go & Rust
+- Python & pandas
+
+### When I'm not coding
+
+- Enjoys drums and indie music
+- Weekends are for side projects and long walks
+
+### Quick intro
+
+- 🎯 Interested in databases and debugging
+- 🗣️ Speaks Hungarian & Vietnamese
+- 🌱 Learning French and Slovak
